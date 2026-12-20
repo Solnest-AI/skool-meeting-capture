@@ -1,0 +1,109 @@
+{
+ "repo": "Solnest-AI/skool-meeting-capture",
+ "slug": "meeting-capture",
+ "version": "1.0.0",
+ "files": [
+  {
+   "path": ".env.example",
+   "digest": "4f94f2d881171b881b8bada4801188f11921c944ee7889588bb6d957d5c8338e"
+  },
+  {
+   "path": ".gitignore",
+   "digest": "06c625fd77fd05622c28f841722dab3f94c09cd261de3e296b9aa5e41b81859f"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "digest": "46b5c7b2d7db34618be084d46694c8af3cac358069cd58f042a0c0c4de60561d"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "512e03ab937f94bc88d25fa73fbf19f9c1623c8db4f430b133bfab4dc28a8ce5"
+  },
+  {
+   "path": "LICENSE",
+   "digest": "eb53363404508d2d30e248d979cca07b9d9543943d3d6fcf625eba6ebd7dce75"
+  },
+  {
+   "path": "README.md",
+   "digest": "62a3650193c560c77192c0ed8b6f24d865168d4d4e0519f13596c942a738fdc6"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "fb637b34420146de34f5408d6493a9dca3b166cdc299d65e7ab00ea46685550b"
+  },
+  {
+   "path": "UPDATE.md",
+   "digest": "7ec663b3c562e6f37a05690b2ea931774763030402cd17dd3b342da9a4da894d"
+  },
+  {
+   "path": "VERSION",
+   "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+  },
+  {
+   "path": "capture.py",
+   "digest": "b147be15d555ed82f9a19806beb8a5308e63e2e12974f7cc1664e80b04dc1428"
+  },
+  {
+   "path": "classroom.py",
+   "digest": "35850c2ef8284569df60836efd6128e927f59039e3331f31845fe2b478f83374"
+  },
+  {
+   "path": "engine/plaud_sync.py",
+   "digest": "98c889a2320deb214cf3eb15d3135c4fa57e7b875ea4ee417ce4aa515e70b7fa"
+  },
+  {
+   "path": "engine/settings.py",
+   "digest": "5e86aa066f1747597aaafca4e3d860cd45980984111b523b60ad3af659c392e9"
+  },
+  {
+   "path": "engine/vtt.py",
+   "digest": "576c5c04a32bdc66eb06306de620c6a704dc518f84a46d19812bb13ef238efa0"
+  },
+  {
+   "path": "engine/zoom_sync.py",
+   "digest": "36b0773eae9e4f1cb3904a3ddefd35ae759f1204a27d827c53e25f45a573c884"
+  },
+  {
+   "path": "files.json",
+   "digest": "160dd9f0fc5dcc3e99c3410fe95ace70961244a51919471dbb5b8532757dee0f"
+  },
+  {
+   "path": "install.py",
+   "digest": "f1fc9c3be68605f7eb143c9f0ff8f90b2da33042f05a9b30d88b950d92cbfeff"
+  },
+  {
+   "path": "requirements.lock",
+   "digest": "53c8c3b8b0a19b68a2c0f6b48cf42d898cf4b91b8aec4907aa34c65bbe7c2b23"
+  },
+  {
+   "path": "requirements.txt",
+   "digest": "fe4a4ea5c7bc952d03eba5794013d3c3794934295b919d8072e0e745ebea033a"
+  },
+  {
+   "path": "scripts/schedule.py",
+   "digest": "9060d8b995ba179ba0824697cd5bd13c7499812af4231e8e769bf7f43ded5fb2"
+  },
+  {
+   "path": "scripts/solnest_autoupdate.py",
+   "digest": "687ad3374e4c6c78915cd3d7ea6d2f11434bb36f6b1bb63a61bd4e4293dbdec7"
+  },
+  {
+   "path": "settings.example.json",
+   "digest": "bd35eb1e0d58fb3bfc6be966d23909eaabca81b3bc8a30f71e04fce02d5f3498"
+  }
+ ],
+ "backupFiles": [
+  {
+   "path": "CLAUDE.md",
+   "digest": "da4e1eea528801f93cf54a4c91e8b96a01e7a73ed0c4a0b71ad4f0688080a622"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "3a734bae811e901a3db36d1b052f2141056b28d3e8a26c8dbb293301ba765336"
+  },
+  {
+   "path": "files.json",
+   "digest": "e5aef93cd735d808208313e8a3061e9cd5497ad7193d5fa71d564792fe94edb6"
+  }
+ ]
+}

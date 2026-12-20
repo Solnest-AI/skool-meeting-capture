@@ -1,0 +1,6 @@
+{
+  "folder": "~/Meetings",
+  "sources": ["plaud", "zoom"],
+  "intervalMinutes": 15,
+  "zoomDays": 30
+}

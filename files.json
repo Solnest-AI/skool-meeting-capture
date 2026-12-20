@@ -1,0 +1,50 @@
+[
+ {
+  "file": ".env.example",
+  "digest": "4f94f2d881171b881b8bada4801188f11921c944ee7889588bb6d957d5c8338e"
+ },
+ {
+  "file": "LICENSE",
+  "digest": "eb53363404508d2d30e248d979cca07b9d9543943d3d6fcf625eba6ebd7dce75"
+ },
+ {
+  "file": "VERSION",
+  "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+ },
+ {
+  "file": "capture.py",
+  "digest": "b147be15d555ed82f9a19806beb8a5308e63e2e12974f7cc1664e80b04dc1428"
+ },
+ {
+  "file": "engine/plaud_sync.py",
+  "digest": "98c889a2320deb214cf3eb15d3135c4fa57e7b875ea4ee417ce4aa515e70b7fa"
+ },
+ {
+  "file": "engine/settings.py",
+  "digest": "5e86aa066f1747597aaafca4e3d860cd45980984111b523b60ad3af659c392e9"
+ },
+ {
+  "file": "engine/vtt.py",
+  "digest": "576c5c04a32bdc66eb06306de620c6a704dc518f84a46d19812bb13ef238efa0"
+ },
+ {
+  "file": "engine/zoom_sync.py",
+  "digest": "36b0773eae9e4f1cb3904a3ddefd35ae759f1204a27d827c53e25f45a573c884"
+ },
+ {
+  "file": "requirements.lock",
+  "digest": "53c8c3b8b0a19b68a2c0f6b48cf42d898cf4b91b8aec4907aa34c65bbe7c2b23"
+ },
+ {
+  "file": "requirements.txt",
+  "digest": "fe4a4ea5c7bc952d03eba5794013d3c3794934295b919d8072e0e745ebea033a"
+ },
+ {
+  "file": "scripts/schedule.py",
+  "digest": "9060d8b995ba179ba0824697cd5bd13c7499812af4231e8e769bf7f43ded5fb2"
+ },
+ {
+  "file": "settings.example.json",
+  "digest": "bd35eb1e0d58fb3bfc6be966d23909eaabca81b3bc8a30f71e04fce02d5f3498"
+ }
+]
