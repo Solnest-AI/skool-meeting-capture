@@ -28,7 +28,8 @@ def main():
     bindir=dest/'bin';bindir.mkdir(exist_ok=True)
     (bindir/'python.txt').write_text(str(py),encoding='utf8')
     launcher=bindir/'py'
-    launcher.write_bytes(b'#!/bin/sh\nexec "$(dirname "$0")/../.venv/bin/python" "$@"\n')
+    relative = "Scripts/python.exe" if os.name == "nt" else "bin/python"
+    launcher.write_bytes(('#!/bin/sh\nexec "$(dirname "$0")/../.venv/' + relative + '" "$@"\n').encode('utf-8'))
     launcher.chmod(0o700)
     subprocess.run([str(py),'-B','-m','compileall','-q','-x',r'(\.venv|__pycache__|[\\/]state[\\/])',str(dest)],check=True)
     (dest/'workspace').mkdir(exist_ok=True)

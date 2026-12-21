@@ -40,7 +40,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-RUNNER_VERSION = 2
+RUNNER_VERSION = 3
 HOME = Path(os.environ.get("SOLNEST_HOME") or (Path.home() / ".solnest")).expanduser().absolute()
 SETTINGS = Path(os.environ.get("SOLNEST_CLAUDE_SETTINGS") or (Path.home() / ".claude" / "settings.json")).expanduser().absolute()
 TOOLS = HOME / "tools.json"
@@ -142,7 +142,7 @@ def write_starter(tools: dict) -> None:
     lines += ['for p in python3 python; do', '  if command -v "$p" >/dev/null 2>&1 && "$p" -c "import sys; sys.exit(sys.version_info < (3, 9))" 2>/dev/null; then exec "$p" "$S" run; fi',
               "done", "exit 0", ""]
     HOME.mkdir(parents=True, exist_ok=True)
-    STARTER.write_text("\n".join(lines), encoding="utf-8", newline="\n")
+    STARTER.write_bytes("\n".join(lines).encode("utf-8"))
 
 
 def _hook_command() -> str:

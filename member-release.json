@@ -1,7 +1,7 @@
 {
  "repo": "Solnest-AI/skool-meeting-capture",
  "slug": "meeting-capture",
- "version": "1.0.0",
+ "version": "1.0.1",
  "files": [
   {
    "path": ".env.example",
@@ -13,7 +13,7 @@
   },
   {
    "path": "CHANGELOG.md",
-   "digest": "46b5c7b2d7db34618be084d46694c8af3cac358069cd58f042a0c0c4de60561d"
+   "digest": "ad5e6e3ac8e8543febe9d63c78ec40ef5a9bcc3ab4f63b5b67167c2c128a72fa"
   },
   {
    "path": "CLAUDE.md",
@@ -37,7 +37,7 @@
   },
   {
    "path": "VERSION",
-   "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+   "digest": "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066"
   },
   {
    "path": "capture.py",
@@ -69,7 +69,7 @@
   },
   {
    "path": "install.py",
-   "digest": "f1fc9c3be68605f7eb143c9f0ff8f90b2da33042f05a9b30d88b950d92cbfeff"
+   "digest": "c7eccfb385b9c66355e32a6736eb4f3083d77c8deb6ef0dc119b8f0576194d05"
   },
   {
    "path": "requirements.lock",
@@ -85,7 +85,7 @@
   },
   {
    "path": "scripts/solnest_autoupdate.py",
-   "digest": "687ad3374e4c6c78915cd3d7ea6d2f11434bb36f6b1bb63a61bd4e4293dbdec7"
+   "digest": "4dd30089ac3eb037b522eff2393e312f0eba1b2363bffc456edf8484c1c62466"
   },
   {
    "path": "settings.example.json",
